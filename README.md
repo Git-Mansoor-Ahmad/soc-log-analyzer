@@ -128,7 +128,7 @@ python -m pytest tests/ -v        # or with pytest
 ```
 
 CI runs the tests, a smoke test on all three sample formats, and a package
-install check on Python 3.9–3.12 for every push.
+install check on Python 3.10–3.13 for every push.
 
 ## How it works
 
